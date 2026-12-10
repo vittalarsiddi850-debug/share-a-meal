@@ -47,4 +47,4 @@ npm run dev
 ```
 
 Open `http://localhost:3000` in your browser. Use **Explore in Demo Mode** on `/login` to test Donor, Approved NGO, Pending NGO, Volunteer, and Admin workflows.
-                                                                                 
+                                                                                                                       
